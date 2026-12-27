@@ -1,92 +1,57 @@
 # Ink-Spire — AI-Powered Storytelling Platform
 
-> An interactive AI-powered storytelling platform that helps users create, develop, and explore stories through intelligent narrative assistance.
+An interactive writing platform that uses AI assistance to help users explore ideas, develop narratives, and continue their stories.
 
 **Live Demo:** https://ink-spire-grs6hxh4u-renukas-projects-91cfcc1d.vercel.app/
 
----
+## Overview
 
-## ✨ About
+Ink-Spire brings a modern writing interface together with generative-AI capabilities. It is designed to support the creative process—from exploring a story direction to developing and extending a narrative—while keeping the writer in control of the creative work.
 
-**Ink-Spire** is an AI-powered storytelling platform designed to make creative writing more interactive and collaborative.
+## Features
 
-The platform assists users in developing stories, generating ideas, continuing narratives, and exploring creative possibilities with the help of AI.
+- AI-assisted story generation and narrative continuation
+- Creative support for exploring story ideas and directions
+- Interactive writing experience
+- Responsive user interface
+- Frontend and backend application structure
+- AI integration through the Google Generative AI SDK
 
-It combines a modern web interface with AI-powered storytelling capabilities to create an engaging writing experience.
+## Technology Stack
 
----
+### Frontend
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- React Router
+- Framer Motion
 
-## 🚀 Key Features
+### Backend
+- Node.js
+- Express.js
+- Google Generative AI SDK
+- dotenv
 
-* 🤖 **AI-Assisted Storytelling** — Generate and develop story content with AI
-* ✍️ **Interactive Writing** — Build and continue narratives dynamically
-* 💡 **Creative Assistance** — Explore ideas, characters, and story directions
-* 📖 **Narrative Development** — Maintain continuity while developing stories
-* 🎨 **Modern UI** — Clean and responsive interface for an immersive writing experience
-* 📱 **Responsive Design** — Works across desktop, tablet, and mobile devices
-* ⚡ **Interactive Experience** — Dynamic frontend interactions for a smooth workflow
-
----
-
-## 🛠️ Tech Stack
-
-| Technology             | Purpose                                   |
-| ---------------------- | ----------------------------------------- |
-| **React / TypeScript** | Frontend application                      |
-| **Tailwind CSS**       | Responsive UI and styling                 |
-| **Node.js**            | Backend runtime                           |
-| **Express.js**         | Backend API layer                         |
-| **AI / LLM**           | Story generation and narrative assistance |
-| **Git & GitHub**       | Version control and collaboration         |
-| **Vercel**             | Deployment                                |
-
----
-
-## 📂 Project Structure
-
-```text
-Ink-Spire/
-├── frontend/       # React/TypeScript frontend
-├── backend/        # Backend services and APIs
-├── fine_tuning/    # Model fine-tuning resources
-├── .env.example    # Environment variable template
-├── .gitignore
-├── LICENSE
-└── README.md
-```
-
----
-
-## 🎯 Project Goals
-
-Ink-Spire aims to:
-
-* Make AI-assisted creative writing more accessible
-* Help writers overcome creative blocks
-* Provide an interactive environment for developing stories
-* Combine human creativity with AI-generated ideas
-* Explore practical applications of generative AI in creative domains
-
----
-
-## ⚙️ Getting Started
+## Getting Started
 
 ### Prerequisites
+- Node.js
+- npm
+- An API key for the configured AI service
 
-Make sure you have the following installed:
-
-* **Node.js**
-* **npm**
-* **Git**
-
-### Clone the Repository
+### Clone the repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/renugc9922/Ink-Spire.git
 cd Ink-Spire
 ```
 
-### Frontend Setup
+### Configure the backend
+
+Create a `.env` file in the backend directory and add the environment variables required by the server. Keep API keys private and never commit the real `.env` file.
+
+### Start the frontend
 
 ```bash
 cd frontend
@@ -94,58 +59,26 @@ npm install
 npm run dev
 ```
 
-### Backend Setup
+### Start the backend
 
-Open another terminal:
+In a separate terminal:
 
 ```bash
 cd backend
 npm install
-npm start
+npm run dev
 ```
 
-> Environment variables may be required depending on the AI services and backend configuration. Refer to `.env.example` for the required configuration.
+The backend development script uses Nodemon. The frontend URL is shown by Vite in the terminal.
+
+## Future Scope
+
+- Improved long-form narrative consistency
+- Richer character and story development tools
+- More writing-style and genre controls
+- Story export options
+- Collaborative writing features
 
 ---
 
-## 🌐 Live Demo
-
-**Ink-Spire:**
-https://ink-spire-grs6hxh4u-renukas-projects-91cfcc1d.vercel.app/
-
----
-
-## 🔮 Future Scope
-
-* Advanced character development and memory
-* Improved long-form narrative consistency
-* Personalized writing styles
-* Voice-based storytelling
-* Enhanced AI model fine-tuning
-* Story export in multiple formats
-* Collaborative real-time storytelling
-* Expanded genre and storytelling controls
-
----
-
-## 📄 License
-
-This project is licensed under the **MIT License**.
-
-See the [LICENSE](LICENSE) file for details.
-
----
-
-## 👩‍💻 Developer
-
-Developed as an **AI-powered storytelling platform project** exploring the integration of generative AI with modern web technologies.
-
----
-
-<div align="center">
-
-### ✍️ Imagine. Create. Tell Your Story.
-
-**Built with React • TypeScript • Node.js • AI**
-
-</div>
+**Imagine. Create. Tell Your Story.**
